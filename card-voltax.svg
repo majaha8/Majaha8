@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="Voltax Website">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a30"/><stop offset="1" stop-color="#0b1120"/></linearGradient>
+<radialGradient id="g"><stop offset="0" stop-color="#fbbf24" stop-opacity=".22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<clipPath id="k"><rect width="480" height="250" rx="16"/></clipPath></defs>
+<g clip-path="url(#k)"><rect width="480" height="250" fill="url(#b)"/><circle cx="450" cy="10" r="170" fill="url(#g)"/><rect width="480" height="4" fill="#fbbf24"/></g>
+<rect x=".5" y=".5" width="479" height="249" rx="16" fill="none" stroke="#334155"/>
+<text x="26" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="2" fill="#fbbf24">STATIC WEBSITE</text>
+<text x="452" y="44" text-anchor="end" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="20" fill="#94a3b8">↗</text>
+<text x="26" y="78" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f8fafc">Voltax Website</text>
+<text x="26" y="112" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#cbd5e1">Marketing site for an electrical and</text>
+<text x="26" y="135" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#cbd5e1">infrastructure solutions company, built from</text>
+<text x="26" y="158" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="15" fill="#cbd5e1">Nunjucks templates with no runtime deps.</text>
+<rect x="26" y="198" width="81" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".45"/><text x="66" y="216" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e2e8f0">Nunjucks</text>
+<rect x="115" y="198" width="96" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".45"/><text x="163" y="216" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e2e8f0">JavaScript</text>
+<rect x="219" y="198" width="43" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".45"/><text x="240" y="216" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e2e8f0">CSS</text>
+<rect x="270" y="198" width="73" height="28" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".45"/><text x="307" y="216" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#e2e8f0">Netlify</text>
+</svg>

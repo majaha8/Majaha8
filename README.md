@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Majaha Moyo (MJ) - Software Developer. Software engineering, infrastructure, automation and systems."/>
+  <img src="./header.svg" width="100%" alt="Majaha Moyo (MJ) - Software Developer. Software engineering, infrastructure, automation and systems."/>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <b>Hi, I'm Majaha (MJ). I build software and the systems it runs on, from the database to the hardware.</b>
 </p>
 
-## 👨‍💻 About Me
+<img src="./title-about.svg" width="100%" alt="About Me"/>
 
 I'm a software developer with a Computer Systems Engineering background (Tshwane University of Technology). My interests are **software engineering, infrastructure, automation and systems development**, and I like work where code meets real machines.
 
@@ -29,7 +29,7 @@ mj = {
 }
 ```
 
-## 🛠️ Tech Stack
+<img src="./title-stack.svg" width="100%" alt="Tech Stack"/>
 
 <p align="center"><sub><b>BACKEND &amp; DATA</b></sub><br/>
   <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
@@ -48,16 +48,16 @@ mj = {
   <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
 
-## 🚀 Featured Projects
+<img src="./title-projects.svg" width="100%" alt="Featured Projects"/>
 
 <p align="center">
-  <a href="https://github.com/majaha8/student"><img src="./assets/card-student.svg" width="410" alt="Student Activity Tracker - Flask task manager with HTMX and Bulma"/></a>
-  <a href="https://github.com/majaha8/smart-irrigation"><img src="./assets/card-irrigation.svg" width="410" alt="Smart Irrigation - ESP32 watering automation with Firebase"/></a>
-  <a href="https://github.com/majaha8/smart-home"><img src="./assets/card-smart-home.svg" width="410" alt="Smart Home Control - Flask panel for ESP32 lights and plugs"/></a>
-  <a href="https://github.com/majaha8/voltax-website"><img src="./assets/card-voltax.svg" width="410" alt="Voltax Website - static site built with Nunjucks"/></a>
+  <a href="https://github.com/majaha8/student"><img src="./card-student.svg" width="410" alt="Student Activity Tracker - Flask task manager with HTMX and Bulma"/></a>
+  <a href="https://github.com/majaha8/smart-irrigation"><img src="./card-irrigation.svg" width="410" alt="Smart Irrigation - ESP32 watering automation with Firebase"/></a>
+  <a href="https://github.com/majaha8/smart-home"><img src="./card-smart-home.svg" width="410" alt="Smart Home Control - Flask panel for ESP32 lights and plugs"/></a>
+  <a href="https://github.com/majaha8/voltax-website"><img src="./card-voltax.svg" width="410" alt="Voltax Website - static site built with Nunjucks"/></a>
 </p>
 
-## 📊 GitHub Activity
+<img src="./title-activity.svg" width="100%" alt="GitHub Activity"/>
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=majaha8&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=a78bfa" height="170" alt="GitHub statistics"/>
@@ -72,7 +72,7 @@ mj = {
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=majaha8&bg_color=0f172a&color=e2e8f0&line=38bdf8&point=a78bfa&area=true&area_color=38bdf8&hide_border=true" width="100%" alt="Contribution activity graph"/>
 </p>
 
-## 📬 Let's Connect
+<img src="./title-connect.svg" width="100%" alt="Let's Connect"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/majaha8"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
@@ -83,3 +83,5 @@ mj = {
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=majaha8&label=Profile%20views&color=38bdf8&style=flat-square" alt="Profile views"/>
 </p>
+
+<img src="./footer.svg" width="100%" alt=""/>
